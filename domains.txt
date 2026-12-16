@@ -6,3 +6,5 @@ pehchaanstage.uidai.gov.in
 voltu.energy
 sunshow.in
 p2p.rengy.in
+ddm.network
+test.ddm.network
